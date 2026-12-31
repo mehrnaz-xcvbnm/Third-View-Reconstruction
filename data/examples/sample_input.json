@@ -1,0 +1,52 @@
+
+{
+  "front_view": {
+      "segments": [
+          {
+              "start": [0, 0],
+              "end": [4, 0],
+              "line_type": "visible"
+          },
+          {
+              "start": [4, 0],
+              "end": [4, 3],
+              "line_type": "visible"
+          },
+          {
+              "start": [4, 3],
+              "end": [0, 3],
+              "line_type": "visible"
+          },
+          {
+              "start": [0, 3],
+              "end": [0, 0],
+              "line_type": "visible"
+          }
+      ]
+  },
+
+  "top_view": {
+      "segments": [
+          {
+              "start": [0, 0],
+              "end": [4, 0],
+              "line_type": "visible"
+          },
+          {
+              "start": [4, 0],
+              "end": [4, 2],
+              "line_type": "visible"
+          },
+          {
+              "start": [4, 2],
+              "end": [0, 2],
+              "line_type": "visible"
+          },
+          {
+              "start": [0, 2],
+              "end": [0, 0],
+              "line_type": "visible"
+          }
+      ]
+  }
+}

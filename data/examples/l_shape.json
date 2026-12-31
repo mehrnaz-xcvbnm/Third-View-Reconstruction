@@ -1,0 +1,131 @@
+{
+    "front_view": {
+      "segments": [
+        {
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            4,
+            0
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            4,
+            0
+          ],
+          "end": [
+            4,
+            2
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            4,
+            2
+          ],
+          "end": [
+            2,
+            2
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            2,
+            2
+          ],
+          "end": [
+            2,
+            4
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            2,
+            4
+          ],
+          "end": [
+            0,
+            4
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            0,
+            4
+          ],
+          "end": [
+            0,
+            0
+          ],
+          "line_type": "visible"
+        }
+      ]
+    },
+    "top_view": {
+      "segments": [
+        {
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            4,
+            0
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            4,
+            0
+          ],
+          "end": [
+            4,
+            2
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            4,
+            2
+          ],
+          "end": [
+            0,
+            2
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            0,
+            2
+          ],
+          "end": [
+            0,
+            0
+          ],
+          "line_type": "visible"
+        },
+        {
+          "start": [
+            2,
+            0
+          ],
+          "end": [
+            2,
+            2
+          ],
+          "line_type": "visible"
+        }
+      ]
+    }
+  }
